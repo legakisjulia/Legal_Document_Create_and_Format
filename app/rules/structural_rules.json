@@ -1,0 +1,46 @@
+[
+  {
+    "rule_id": "signature_block_formatting",
+    "category": "structural",
+    "description": "Ensure each signature block is formatted correctly and grouped with its own introductory text.",
+    "auto_correct": true,
+    "confidence": "high",
+    "handler": "apply_signature_block_formatting"
+  },
+  {
+    "rule_id": "keep_first_signature_block_together",
+    "category": "structural",
+    "description": "Keep the first signature block with its designated text, but do not chain it to later blocks.",
+    "auto_correct": true,
+    "confidence": "high",
+    "handler": "apply_keep_first_signature_block_together"
+  },
+  {
+    "rule_id": "keep_certificate_of_service_with_second_signature",
+    "category": "structural",
+    "description": "Keep the certificate of service text and the second signature block together so they move as one unit when needed.",
+    "auto_correct": true,
+    "confidence": "high",
+    "handler": "apply_keep_certificate_of_service_with_second_signature"
+  },
+  {
+    "rule_id": "prevent_second_signature_page_break",
+    "category": "structural",
+    "description": "Ensure the second signature block does not split onto a new page and stays on the same page as the certificate of service if space allows.",
+    "auto_correct": true,
+    "confidence": "high",
+    "handler": "apply_prevent_second_signature_page_break"
+  },
+  {
+    "rule_id": "certificate_of_service_rules",
+    "category": "structural",
+    "description": "Update certificate of service date and keep the certificate body and signature lines together with the title.",
+    "action": "auto_correct"
+  },
+  {
+    "rule_id": "signature_block_integrity",
+    "category": "structural",
+    "description": "Keep 'Respectfully submitted' with the full signature block and remove bold from signature lines.",
+    "action": "auto_correct"
+  }
+]

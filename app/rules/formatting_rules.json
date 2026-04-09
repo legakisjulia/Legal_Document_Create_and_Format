@@ -1,0 +1,62 @@
+[
+  {
+    "rule_id": "motion_title_formatting",
+    "category": "formatting",
+    "description": "Format the detected motion title in ALL CAPS, bold, underlined, and centered.",
+    "detection": "detected_title_paragraph",
+    "action": "auto_correct",
+    "confidence_threshold": 0.85,
+    "change_log_template": "Formatted motion title to ALL CAPS / bold / underlined / centered."
+  },
+  {
+    "rule_id": "body_double_spacing",
+    "category": "formatting",
+    "description": "Apply double spacing to body text while preserving exempt areas.",
+    "detection": "body_paragraph_not_in_exempt_section",
+    "action": "auto_correct",
+    "confidence_threshold": 0.95,
+    "change_log_template": "Set body text to double spacing."
+  },
+  {
+    "rule_id": "smart_quotes_conversion",
+    "category": "formatting",
+    "description": "Convert straight quotes to smart quotes in ordinary text when safe.",
+    "detection": "ordinary_text_with_straight_quotes",
+    "action": "auto_correct_if_confident",
+    "confidence_threshold": 0.9,
+    "change_log_template": "Converted straight quotes to smart quotes where safe."
+  },
+  {
+    "rule_id": "remove_bold_above_deputy_clerk",
+    "category": "formatting",
+    "description": "Remove bold formatting from all content at or above the first line containing Deputy Clerk.",
+    "detection": "first_deputy_clerk_line",
+    "action": "auto_correct_if_found",
+    "confidence_threshold": 0.95,
+    "change_log_template": "Removed bold formatting from content at or above the Deputy Clerk line."
+  },
+  {
+    "rule_id": "case_info_header_spacing",
+    "category": "formatting",
+    "description": "Set Property / Case No. / Description lines on page 1 to exact single spacing.",
+    "action": "auto_correct"
+  },
+  {
+    "rule_id": "deputy_clerk_block_rules",
+    "category": "formatting",
+    "description": "Standardize DEPUTY CLERK block casing, spacing, and remove bold/italic/underline formatting.",
+    "action": "auto_correct"
+  },
+  {
+    "rule_id": "please_serve_spacing",
+    "category": "formatting",
+    "description": "Set all text under PLEASE SERVE to exact single spacing.",
+    "action": "auto_correct"
+  },
+  {
+    "rule_id": "enforce_times_new_roman",
+    "category": "formatting",
+    "description": "Standardize all document text to Times New Roman.",
+    "action": "auto_correct"
+  }
+]

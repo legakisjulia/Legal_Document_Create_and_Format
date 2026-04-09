@@ -1,0 +1,11 @@
+[
+  {
+    "rule_id": "court_paper_size_flag",
+    "category": "court_specific",
+    "description": "Set all generated documents to legal paper size.",
+    "detection": "all_documents",
+    "action": "auto_correct",
+    "confidence_threshold": 1.0,
+    "change_log_template": "Set document paper size to legal."
+  }
+]
