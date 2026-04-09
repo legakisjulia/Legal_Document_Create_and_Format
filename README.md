@@ -120,8 +120,6 @@ They should review and change these items before first use:
 - `outputs/`: generated documents and changelogs are created here at runtime and should stay out of version control.
 
 ## Safe GitHub publishing guidance
-This GitHub-ready package removes generated output files, cache files, and sample `.docx` artifacts so legal work product is not published by accident.
-
 Before publishing future changes, make sure you do **not** commit:
 - real client documents
 - generated corrected documents
